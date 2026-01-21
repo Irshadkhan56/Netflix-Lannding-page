@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.sectionone{
+    width: 90%;
+    background-image: url(imges/netlex\ pic.jpg);
+    height: 1080px;
+    margin: auto;
+}
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+}
+.text{
+    color: white;
+}
+button{
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+}
+.herotext{
+    text-align: center;
+    color: white;
+    padding-top: 200px;
+    /* gap: 20px; */
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+        /* width: 60%; */
+        font-size: 43px;
+}
+.herotext input{
+    /* width: 10%; */
+    padding: 15px 50px;
+    background-color: none;
+    border-radius: 10px;
+}
+.herotext input::placeholder{
+    color: black;
+    font-size: 18px;
+}
+.text{
+    font-size: 50px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: red;
+}
+.herotext button{
+    padding: 18px 50px;
+    /* gap: 20xp; */
+    border-radius: 10px;
+    /* width: fit-content  ; */
+    border-radius: 10px;
+}
+/* .herotext button img{
+    width: 3%;
+} */
+ .btn button{
+    /* margin: auto; */
+    border-radius: 10px;
+   
+ }
+ .btn2{
+    background-color: red;
+    color: white;
+    padding: 14px 40px;
+ }
+ .btn button img{
+    width: 20%;
+    margin-right: 10px;
+ }
+.section2{
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 70px;
+    margin-top: 50px;
+    flex-direction: row-reverse;
+    background-color: black;
+    color: white;
+}
+.section3{
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 70px;
+    margin-top: 50px;
+    /* flex-direction: row-reverse; */
+    background-color: black;
+    color: white;
+}
+.section4{
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 70px;
+    margin-top: 50px;
+    flex-direction: row-reverse;
+    background-color: black;
+    color: white;
+}
+.section5{
+    width: 90%;
+    height: 100vh;
+    margin: auto;
+    margin-top: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+
+}
+.textinline{
+   display: flex;
+   justify-content: space-around;
+   gap: 350px;
+   height: 70px;
+   background-color: gray;
+   width: 80%;
+   margin: auto;
+   align-items: center ;
+   /* font-weight: bold; */
+   margin-top: 17px;
+   font-size: 20px;
+   
+}
+.textinline :hover{
+    cursor: pointer;
+}
+.textinline img{
+    margin-left: 10px;
+}
+.text2 h2{
+     font-weight: 50px;
+     /* font-size: larger; */
+     font-size: 35px;
+}
+.section5 input{
+    /* width: 10%; */
+    padding: 15px 80px;
+    margin-top: 30px;
+    background-color: gray;
+    color: rgb(11, 14, 12);
+    border-radius: 10px;
+}
+.section5 input::placeholder{
+    color: white;
+    font-size: 18px;
+}
+.section5 button{
+    padding: 18px 30px;
+    /* gap: 20xp; */
+    border-radius: 10px;
+}
+.section5 p{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+footer{
+    width: 90%;
+    height: 74vh;
+    background-color: black;
+    color: white;
+    margin-top: 50px;
+    /* text-align: center; */
+    padding-top: 30px;
+    /* color: white; */
+    margin: auto;
+    margin-top: 10px;
+}
+footer p{
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 180px;
+}
+.footerlinks{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    flex-direction: column;
+    color: white;
+   
+}
+.linkcolumn{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+     display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    color: white;
+}
+.textinline:hover {
+    transform: scale(1.02);
+    background-color: gray;
+    transition-duration: 1s;
+    box-shadow: 0px  4px 15px rgba(0, 0, 0, 0.2);
+    
+}
+.linkcolumn a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+@media screen  and (max-width:768px){
+    .section2{
+        flex-direction: column;
+        height: auto;
+    }
+    .section3{
+        flex-direction: column;
+        height: auto;
+    }
+    .section4{
+        flex-direction: column;
+        height: auto;
+    }
+    .herotext{
+        font-size: 30px;
+        padding-top: 100px;
+    }
+    footer{
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 0%;
+    }
+    .footerlinks{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 0%;
+    }
+    
+}
+
+
+
+img {
+    max-width: 100%;
+    /* height: auto; */
+}
+
+.sectionone,
+.section2,
+.section3,
+.section4,
+.section5,
+footer {
+    height: auto;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        height: auto;
+    }
+
+    .herotext {
+        font-size: 26px;
+        padding: 80px 20px;
+    }
+
+    .input {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .herotext input,
+    .section5 input {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .herotext button,
+    .section5 button {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+@media (max-width: 768px) {
+    .section2,
+    .section3,
+    .section4 {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+        gap: 30px;
+    }
+
+    .phototext h1 {
+        font-size: 28px;
+    }
+
+    .phototext p {
+        font-size: 16px;
+    }
+}
+@media (max-width: 768px) {
+    .textinline {
+        width: 95%;
+        gap: 20px;
+        justify-content: space-between;
+        padding: 0 15px;
+        font-size: 16px;
+    }
+
+    .text2 h2 {
+        font-size: 28px;
+    }
+}
+@media (max-width: 768px) {
+    footer p {
+        margin-left: 20px;
+    }
+    footer{
+        margin: auto;
+        text-align: center;
+    }
+
+    .footerlinks {
+        width: 90%;
+    }
+
+    .linkcolumn {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+}
+@media (max-width: 480px) {
+    .herotext {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+
+    .linkcolumn {
+        grid-template-columns: 1fr;
+    }
+}
